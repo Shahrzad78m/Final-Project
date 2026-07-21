@@ -1,0 +1,22 @@
+[
+  {
+    "studentId": 1,
+    "courseId": 101
+  },
+  {
+    "studentId": 2,
+    "courseId": 104
+  },
+  {
+    "studentId": 1,
+    "courseId": 106
+  },
+  {
+    "studentId": 8,
+    "courseId": 106
+  },
+  {
+    "studentId": 8,
+    "courseId": 105
+  }
+]

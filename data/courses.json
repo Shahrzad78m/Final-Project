@@ -1,0 +1,32 @@
+[
+  {
+    "id": 101,
+    "title": "Programming",
+    "capacity": 30
+  },
+  {
+    "id": 102,
+    "title": "Database",
+    "capacity": 40
+  },
+  {
+    "id": 103,
+    "title": "Network",
+    "capacity": 35
+  },
+  {
+    "id": 104,
+    "title": "Artificial Intelligence",
+    "capacity": 25
+  },
+  {
+    "id": 105,
+    "title": "mabahe",
+    "capacity": 25
+  },
+  {
+    "id": 106,
+    "title": "test",
+    "capacity": 2
+  }
+]
